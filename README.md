@@ -25,7 +25,7 @@ to monitor network traffic and detect suspicious activities.
 
 ### Installation
 
-![Snort Installation](IP/Installation_Snort.png)
+![Snort Installation](Images/Installation_Snort.png)
 
 ## 🔍 2. Nessus – Vulnerability Assessment
 
