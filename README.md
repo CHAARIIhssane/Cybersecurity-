@@ -36,7 +36,7 @@ identify vulnerabilities and analyze potential security risks.
 
 ### Installation
 
-![Nessus Installation](IP/Installation_Nessu.png)
+![Nessus Installation](Images/Installation_Nessu.png)
 
 ### Nessus Scan Results
 
