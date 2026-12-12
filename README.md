@@ -13,7 +13,7 @@ for vulnerability assessment and security monitoring.
 It allows the identification and analysis of potential
 security weaknesses within the network.
 
-![Network Security Platform](IP/Plateforme_de_sécurité_réseau.png)
+![Network Security Platform](Images/Plateforme_de_sécurité_réseau.png)
 
 ## 🛡️ 1. Snort – Intrusion Detection System
 
@@ -36,11 +36,11 @@ identify vulnerabilities and analyze potential security risks.
 
 ### Installation
 
-![Nessus Installation](Images/Installation_Nessu.png)
+![Nessus Installation](Images/Installation_Nessus.png)
 
 ### Nessus Scan Results
 
-![Nessus Results](IP/Tableau_de_bord_des_résultats_Nessus.png)
+![Nessus Results](Images/Tableau_de_bord_des_résultats_Nessus.png)
 
 
 ## 🛠️ Technologies Used
